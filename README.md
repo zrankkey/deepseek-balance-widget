@@ -1,4 +1,4 @@
-# DeepSeek 余额插件（DeepSeek Balance Widget）
+﻿# DeepSeek 余额插件（DeepSeek Balance Widget）
 
 在 DeepSeek Harness（DSH）侧栏实时显示 DeepSeek 账户余额、每个对话和每一轮的消耗，并提供余额倒计时、余额计时、每轮上限与消耗统计。
 
@@ -15,6 +15,8 @@ English: In DSH open **Plugins → Discover → Add index source**, add the inde
 A sidebar widget for DeepSeek Harness that shows the live DeepSeek account balance and the estimated spend of every conversation.
 
 ## Install / 安装
+
+**从 npm 安装 / From npm:** 在 DSH 打开 **插件 → 添加插件**，输入 `deepseek-balance-widget` 并安装。npm 页面：<https://www.npmjs.com/package/deepseek-balance-widget>
 
 **From GitHub:** open <https://github.com/zrankkey/deepseek-balance-widget> → **Code → Download ZIP** (or `git clone https://github.com/zrankkey/deepseek-balance-widget.git`) → extract it to a permanent folder whose top level directly contains `package.json` (the folder from GitHub's Download ZIP is usually `deepseek-balance-widget-main`) → in DSH open **Plugins → Add plugin** → paste the absolute folder path → Install → refresh the page or restart DSH when prompted. Do not move or delete the folder after installing.
 
