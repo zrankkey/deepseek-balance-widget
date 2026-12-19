@@ -1,0 +1,13 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="18" cy="18" r="10" fill="url(#balance-coin)" />
+  <path d="M13.6 12.8L18 18.4L22.4 12.8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M18 18.4V25" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+  <path d="M14.6 19.4H21.4" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+  <path d="M14.6 22.2H21.4" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+  <defs>
+    <linearGradient id="balance-coin" x1="11" y1="9" x2="25" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#41E1AC" />
+      <stop offset="1" stop-color="#3650DE" />
+    </linearGradient>
+  </defs>
+</svg>
