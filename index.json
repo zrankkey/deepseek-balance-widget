@@ -1,51 +1,51 @@
 {
-  "format": 1,
-  "title": {
-    "en": "zrankkey's DSH plugin index",
-    "zh": "zrankkey 的 DSH 插件索引"
-  },
-  "plugins": [
-    {
-      "name": "@local/deepseek-balance-widget",
-      "title": {
-        "en": "DeepSeek Balance Widget",
-        "zh": "DeepSeek 余额插件"
-      },
-      "description": {
-        "en": "Live DeepSeek balance, per-conversation and per-turn spend, countdowns, per-turn limits, balance timers and a 30-day spend chart for DeepSeek Harness.",
-        "zh": "DeepSeek Harness 的实时余额、对话与每轮消耗、余额倒计时、每轮上限、余额计时和近 30 天消耗统计插件。"
-      },
-      "author": "zrankkey",
-      "homepage": "https://github.com/zrankkey/deepseek-balance-widget",
-      "repository": {
-        "url": "https://github.com/zrankkey/deepseek-balance-widget"
-      },
-      "icon": "https://raw.githubusercontent.com/zrankkey/deepseek-balance-widget/main/icon.svg",
-      "metadata": {
-        "keywords": [
-          "deepseek-balance-widget",
-          "deepseek",
-          "dsh",
-          "balance",
-          "budget",
-          "timer",
-          "余额"
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.4.1",
-          "publishTimestamp": 1797665093,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/zrankkey/deepseek-balance-widget",
-            "commit": "f13574e8de87e2b9c82e1e5531e7aeb7b35d6e17"
-          },
-          "engines": {
-            "dsh": "^0.2.2-rc.5 || ^0.3.0-rc.2"
-          }
-        }
-      ]
-    }
-  ]
+    "format":  1,
+    "title":  {
+                  "en":  "zrankkey\u0027s DSH plugin index",
+                  "zh":  "zrankkey 的 DSH 插件索引"
+              },
+    "plugins":  [
+                    {
+                        "name":  "@local/deepseek-balance-widget",
+                        "title":  {
+                                      "en":  "DeepSeek Balance Widget",
+                                      "zh":  "DeepSeek 余额插件"
+                                  },
+                        "description":  {
+                                            "en":  "Live DeepSeek balance, per-conversation and per-turn spend, countdowns, per-turn limits, balance timers and a 30-day spend chart for DeepSeek Harness.",
+                                            "zh":  "DeepSeek Harness 的实时余额、对话与每轮消耗、余额倒计时、每轮上限、余额计时和近 30 天消耗统计插件。"
+                                        },
+                        "author":  "zrankkey",
+                        "homepage":  "https://github.com/zrankkey/deepseek-balance-widget",
+                        "repository":  {
+                                           "url":  "https://github.com/zrankkey/deepseek-balance-widget"
+                                       },
+                        "icon":  "https://raw.githubusercontent.com/zrankkey/deepseek-balance-widget/main/icon.svg",
+                        "metadata":  {
+                                         "keywords":  [
+                                                          "deepseek-balance-widget",
+                                                          "deepseek",
+                                                          "dsh",
+                                                          "balance",
+                                                          "budget",
+                                                          "timer",
+                                                          "余额"
+                                                      ]
+                                     },
+                        "versions":  [
+                                         {
+                                             "version":  "1.4.1",
+                                             "publishTimestamp":  1797665093,
+                                             "source":  {
+                                                            "type":  "git",
+                                                            "url":  "https://github.com/zrankkey/deepseek-balance-widget",
+                                                            "commit":  "1331aca6f7745133455d92e20eaadd1f0155ca1a"
+                                                        },
+                                             "engines":  {
+                                                             "dsh":  "^0.2.2-rc.5 || ^0.3.0-rc.2"
+                                                         }
+                                         }
+                                     ]
+                    }
+                ]
 }
