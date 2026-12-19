@@ -1,0 +1,45 @@
+{
+  "name": "@local/deepseek-balance-widget",
+  "version": "1.4.1",
+  "private": true,
+  "license": "MIT",
+  "description": "DeepSeek account balance, per-conversation and per-turn spend, a 30-day spend chart, countdown budgets with reminder or pause modes, per-turn limits, balance timers with a floating bubble, calendar with actual-vs-calculated comparison, and auxiliary model-call accounting for DSH.",
+  "type": "module",
+  "engines": {
+    "dsh": "^0.2.2-rc.5 || ^0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "INSTALL.md",
+    "INSTALL.zh-CN.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-chat",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-settings-account"
+      ]
+    }
+  }
+}
