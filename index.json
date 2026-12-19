@@ -39,7 +39,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/zrankkey/deepseek-balance-widget",
-            "commit": "5efc7bcd0a868cf213b1202b31ce94f23c31dcf7"
+            "commit": "f13574e8de87e2b9c82e1e5531e7aeb7b35d6e17"
           },
           "engines": {
             "dsh": "^0.2.2-rc.5 || ^0.3.0-rc.2"
