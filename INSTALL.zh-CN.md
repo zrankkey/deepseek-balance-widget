@@ -1,7 +1,7 @@
 # DeepSeek 余额插件 · 安装教程
 
 获取方式（二选一）：GitHub 仓库 <https://github.com/zrankkey/deepseek-balance-widget> 的源码压缩包，或 `deepseek-balance-widget-1.4.1.zip`  
-插件名称：DeepSeek 余额（包名 `@local/deepseek-balance-widget`）
+插件名称：DeepSeek 余额（包名 `deepseek-balance-widget`）
 
 ## 环境要求
 
@@ -41,7 +41,7 @@
 8. **确认已生效**：左侧栏最底部、设置按钮旁边，应出现一个带金额的余额按钮；如果侧栏处于折叠状态，它显示为图标。点击即可打开面板。
 
    如果 1 分钟后仍看不到：
-   - 回到 **「插件」**，确认列表里有 **DeepSeek 余额**（包名 `@local/deepseek-balance-widget`）且是启用状态；
+   - 回到 **「插件」**，确认列表里有 **DeepSeek 余额**（包名 `deepseek-balance-widget`）且是启用状态；
    - 刷新页面或重启 DSH；
    - 检查填的路径是否就是直接包含 `package.json` 的那一层；
    - 如果提示版本不兼容，先升级 DSH，或换用与当前 DSH 版本兼容的插件版本。

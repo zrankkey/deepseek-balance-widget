@@ -1,7 +1,7 @@
 # DeepSeek balance widget · installation
 
 Source: <https://github.com/zrankkey/deepseek-balance-widget> (or the share file `deepseek-balance-widget-1.4.1.zip`)  
-Plugin: DeepSeek balance (`@local/deepseek-balance-widget`)
+Plugin: DeepSeek balance (`deepseek-balance-widget`)
 
 ## Requirements
 
@@ -31,7 +31,7 @@ Plugin: DeepSeek balance (`@local/deepseek-balance-widget`)
 7. If DSH asks for a restart, restart it; otherwise refresh the page (`Ctrl+R`).
 8. Check the bottom of the sidebar beside Settings: a balance button (coin icon plus amount) should be there. In the collapsed rail it is an icon. Click it to open the panel.
 
-If it does not appear: check **Plugins** for **DeepSeek balance** (`@local/deepseek-balance-widget`) and that it is enabled; refresh or restart; verify the path points to the folder containing `package.json`; update DSH if it reports an incompatible version.
+If it does not appear: check **Plugins** for **DeepSeek balance** (`deepseek-balance-widget`) and that it is enabled; refresh or restart; verify the path points to the folder containing `package.json`; update DSH if it reports an incompatible version.
 
 > Security: plugins run with your user permissions. Only install code you trust.
 
