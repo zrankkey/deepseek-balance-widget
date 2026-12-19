@@ -4,6 +4,14 @@
 
 Repository: <https://github.com/zrankkey/deepseek-balance-widget>
 
+## Discover / 在插件发现中安装
+
+1. DSH → **插件 → 发现** → **添加索引源**。
+2. 粘贴索引地址 `https://raw.githubusercontent.com/zrankkey/deepseek-balance-widget/main/index.json`，点击 **添加**。
+3. 搜索 `deepseek-balance-widget` 或 `DeepSeek 余额`，打开条目并点击 **安装**。
+
+English: In DSH open **Plugins → Discover → Add index source**, add the index URL above, then search for `deepseek-balance-widget` (or “DeepSeek 余额”) and choose **Install**. Adding the index once makes later versions appear there.
+
 A sidebar widget for DeepSeek Harness that shows the live DeepSeek account balance and the estimated spend of every conversation.
 
 ## Install / 安装
