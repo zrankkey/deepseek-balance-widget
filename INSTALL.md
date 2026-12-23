@@ -1,6 +1,6 @@
 # DeepSeek balance widget · installation
 
-Source: <https://github.com/zrankkey/deepseek-balance-widget> (or the share file `deepseek-balance-widget-1.4.1.zip`)  
+Source: <https://github.com/zrankkey/deepseek-balance-widget> (or the share file `deepseek-balance-widget-1.4.2.zip`)  
 Plugin: DeepSeek balance (`deepseek-balance-widget`)
 
 ## Requirements
@@ -13,7 +13,7 @@ Plugin: DeepSeek balance (`deepseek-balance-widget`)
 
 1. **Get the source and extract it to a permanent folder** — do not select the zip itself in DSH:
    - **From GitHub**: open <https://github.com/zrankkey/deepseek-balance-widget> → **Code → Download ZIP** (or `git clone https://github.com/zrankkey/deepseek-balance-widget.git`) and extract it. GitHub's Download ZIP folder is usually `deepseek-balance-widget-main`.
-   - **From the share file**: if you received `deepseek-balance-widget-1.4.1.zip`, extract it.
+   - **From the share file**: if you received `deepseek-balance-widget-1.4.2.zip`, extract it.
 
    For example, place it at:
 

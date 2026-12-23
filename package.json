@@ -1,6 +1,6 @@
 {
   "name": "deepseek-balance-widget",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "license": "MIT",
   "description": "DeepSeek account balance, per-conversation and per-turn spend, a 30-day spend chart, countdown budgets with reminder or pause modes, per-turn limits, balance timers with a floating bubble, calendar with actual-vs-calculated comparison, and auxiliary model-call accounting for DSH.",
   "type": "module",

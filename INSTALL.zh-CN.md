@@ -1,6 +1,6 @@
 # DeepSeek 余额插件 · 安装教程
 
-获取方式（二选一）：GitHub 仓库 <https://github.com/zrankkey/deepseek-balance-widget> 的源码压缩包，或 `deepseek-balance-widget-1.4.1.zip`  
+获取方式（二选一）：GitHub 仓库 <https://github.com/zrankkey/deepseek-balance-widget> 的源码压缩包，或 `deepseek-balance-widget-1.4.2.zip`  
 插件名称：DeepSeek 余额（包名 `deepseek-balance-widget`）
 
 ## 环境要求
@@ -13,7 +13,7 @@
 
 1. **先获取源码并解压到一个固定位置**（不要只选中压缩包本身）：
    - **从 GitHub**：打开 <https://github.com/zrankkey/deepseek-balance-widget> → 点 **Code → Download ZIP**（或执行 `git clone https://github.com/zrankkey/deepseek-balance-widget.git`）→ 解压到固定位置。GitHub 的 Download ZIP 解压后通常是 `deepseek-balance-widget-main` 文件夹。
-   - **从压缩包**：如果收到的是 `deepseek-balance-widget-1.4.1.zip`，解压它。
+   - **从压缩包**：如果收到的是 `deepseek-balance-widget-1.4.2.zip`，解压它。
 
    例如放在：
 

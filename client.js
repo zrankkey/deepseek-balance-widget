@@ -1,6 +1,6 @@
 /* DeepSeek balance & per-conversation spend widget: browser half. */
 window.__ModuleLoader__.load({
-  id: '@local/deepseek-balance-widget',
+  id: 'deepseek-balance-widget',
   factory(require) {
     const React = require('react')
     const h = React.createElement

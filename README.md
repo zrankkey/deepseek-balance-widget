@@ -20,7 +20,7 @@ A sidebar widget for DeepSeek Harness that shows the live DeepSeek account balan
 
 **From GitHub:** open <https://github.com/zrankkey/deepseek-balance-widget> → **Code → Download ZIP** (or `git clone https://github.com/zrankkey/deepseek-balance-widget.git`) → extract it to a permanent folder whose top level directly contains `package.json` (the folder from GitHub's Download ZIP is usually `deepseek-balance-widget-main`) → in DSH open **Plugins → Add plugin** → paste the absolute folder path → Install → refresh the page or restart DSH when prompted. Do not move or delete the folder after installing.
 
-If you received the `deepseek-balance-widget-1.4.1.zip` file, extract it and point DSH at its `deepseek-balance-widget` folder instead. Verified on **Windows, DSH Desktop 0.3.0-rc.2**; the manifest accepts the DSH `0.2.2-rc.5` and `0.3.0-rc.2` version lines. Full instructions: [INSTALL.zh-CN.md](INSTALL.zh-CN.md) (中文) · [INSTALL.md](INSTALL.md) (English). Only install plugins from a trusted source.
+If you received the `deepseek-balance-widget-1.4.2.zip` file, extract it and point DSH at its `deepseek-balance-widget` folder instead. Verified on **Windows, DSH Desktop 0.3.0-rc.2**; the manifest accepts the DSH `0.2.2-rc.5` and `0.3.0-rc.2` version lines. Full instructions: [INSTALL.zh-CN.md](INSTALL.zh-CN.md) (中文) · [INSTALL.md](INSTALL.md) (English). Only install plugins from a trusted source.
 
 ## What it does
 
